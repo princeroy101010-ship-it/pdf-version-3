@@ -6,7 +6,6 @@ import { FileText, Loader2, AlertCircle, MailCheck } from "lucide-react";
 import { forgotPassword } from "@/lib/auth";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { PageThemeSync } from "@/context/theme-context";
 
 export default function ForgotPasswordPage() {
   const [email, setEmail] = useState("");
@@ -31,7 +30,6 @@ export default function ForgotPasswordPage() {
   return (
     <div className="flex min-h-screen flex-col bg-white">
       <SiteHeader />
-                <PageThemeSync theme={THEME} />
       
       <main className="flex flex-1 items-center justify-center px-5 py-12">
         <div className="w-full max-w-md">
