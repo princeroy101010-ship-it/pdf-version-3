@@ -151,7 +151,6 @@ export default function SignUpPage() {
           </p>
         </div>
       </main>
-                          <PageThemeSync theme={THEME} />
       
       <SiteFooter />
     </div>

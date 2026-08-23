@@ -70,7 +70,6 @@ export default function SignInPage() {
                 className="w-full rounded-lg border border-[#e5e5e5] bg-white px-4 py-3 text-[15px] text-[#1a1a1a] outline-none transition-colors focus:border-[#D24726] focus:ring-2 focus:ring-[#D24726]/10"
               />
             </div>
-                    <PageThemeSync theme={THEME} />
 
             <div>
               <div className="mb-1.5 flex items-center justify-between">
