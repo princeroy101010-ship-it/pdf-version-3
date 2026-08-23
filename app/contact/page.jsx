@@ -8,7 +8,6 @@ import {
 } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { PageThemeSync } from "@/context/theme-context";
 
 export const metadata = {
   title: "Contact Us — Free PDF Convert",
@@ -69,7 +68,6 @@ export default function ContactPage() {
             <ArrowLeft className="size-4" />
             Back to Home
           </Link>
-          <PageThemeSync theme={THEME} />
 
           <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D24726]/10">
             <Mail className="size-7 text-[#D24726]" />

@@ -5,7 +5,6 @@ import { HowTo } from '@/components/how-to';
 import { Features } from '@/components/Features-home';
 import { ToolsGrid } from '@/components/tools-grid';
 import { FAQ_change_pdf_password,FAQS} from '@/components/faq/Faqchange-pdf-password';
-import { PageThemeSync } from '@/context/theme-context';
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || 'https://freepdfconvert.io';
@@ -203,7 +202,6 @@ export default function Page() {
       <JsonLd />
 
       <SiteHeader theme={THEME} />
-          <PageThemeSync theme={THEME} />
 
       <main>
         {/* =========================================

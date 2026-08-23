@@ -8,7 +8,6 @@ import { verifyEmail, resendVerification } from "@/lib/auth";
 import { useAuth } from "@/context/auth-context";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { PageThemeSync } from "@/context/theme-context";
 
 function VerifyEmailForm() {
   const router = useRouter();
@@ -53,7 +52,6 @@ function VerifyEmailForm() {
   return (
     <div className="flex min-h-screen flex-col bg-white">
       <SiteHeader />
-                          <PageThemeSync theme={THEME} />
       
       <main className="flex flex-1 items-center justify-center px-5 py-12">
         <div className="w-full max-w-md">
