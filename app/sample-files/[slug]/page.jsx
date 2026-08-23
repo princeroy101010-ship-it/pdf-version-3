@@ -19,7 +19,6 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
 import Link from "next/link";
-import { PageThemeSync } from "@/context/theme-context";
 
 const SITE_URL = "https://freepdfconvert.io";
 
@@ -398,7 +397,6 @@ export default async function SamplePage({ params }) {
             className="h-4 w-4"
             aria-hidden="true"
           />
-                    <PageThemeSync theme={THEME} />
 
           <span
             className="font-medium text-[#102d47]"
