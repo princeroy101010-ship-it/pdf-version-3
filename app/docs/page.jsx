@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowLeft, BookOpen, Wrench } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { PageThemeSync } from "@/context/theme-context";
 
 export const metadata = {
   title: "Documentation — Free PDF Convert",
@@ -14,7 +13,6 @@ export default function DocsPage() {
   return (
   <>
  <SiteHeader/>
-           <PageThemeSync theme={THEME} />
  
     <main className="flex min-h-[calc(100vh-64px)] items-center justify-center bg-white px-6">
       <div className="w-full max-w-xl text-center">
