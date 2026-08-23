@@ -1,7 +1,6 @@
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ToolsGrid } from "@/components/tools-grid";
-import { PageThemeSync } from "@/context/theme-context";
 
 
 export const metadata = {
@@ -24,7 +23,6 @@ export default function ToolsPage() {
           Pick a tool to convert, edit or secure your documents in seconds.
         </p>
       </div>
-                          <PageThemeSync theme={THEME} />
       
       <ToolsGrid enableCategories={true} />
    

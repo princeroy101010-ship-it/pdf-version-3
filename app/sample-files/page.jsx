@@ -11,7 +11,6 @@ import {
 import { SAMPLE_FORMATS } from "@/lib/sample-filesdata";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { PageThemeSync } from "@/context/theme-context";
 
 const SITE_URL = "https://freepdfconvert.io";
 const PAGE_URL = `${SITE_URL}/sample-files/`;
@@ -312,7 +311,6 @@ export default function SampleFilesPage() {
             Sample Files
           </span>
         </nav>
-                    <PageThemeSync theme={THEME} />
 
         {/* Hero */}
         <section className="mb-10 max-w-3xl">
