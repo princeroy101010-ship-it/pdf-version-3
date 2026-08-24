@@ -47,7 +47,6 @@ const columns = [
 
 export function SiteFooter({theme}) {
     const primaryColor = theme?.primary || "#D24726";
-    console.log(primaryColor,'ffffffffffff')
 
   return (
     <footer className="border-t border-[#eaeaea] bg-white">

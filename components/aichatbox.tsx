@@ -797,8 +797,6 @@ export default function AIChatBox({
           }
 
 
-console.log("FINAL COMPLETED JOB:", completedJob);
-console.log("DOWNLOAD URL:", completedJob.download_url);
 
           setConversionJob(
             completedJob
@@ -1247,21 +1245,17 @@ console.log("DOWNLOAD URL:", completedJob.download_url);
   return (
     <div
       className="
-        fixed
-        inset-x-0
-        top-3
-        bottom-3
-        z-[9999]
-        flex
-        flex-col
-        items-end
-        justify-end
-        px-3
-        sm:inset-x-auto
-        sm:top-6
-        sm:bottom-6
-        sm:right-6
-        sm:px-0
+         fixed
+      bottom-4
+      right-4
+      z-[9999]
+      flex
+      flex-col
+      items-end
+      pointer-events-none
+
+      sm:bottom-6
+      sm:right-6
       "
       style={
         {

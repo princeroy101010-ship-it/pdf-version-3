@@ -786,8 +786,8 @@ const resetFlow = () => {
 };
   const actionLabel = ACTION_LABELS[slug] || 'Convert now';
   const downloadLabel = result?.filename ? `Download ${result.filename.length > 30 ? result.filename.slice(0, 27) + '...' : result.filename}` : 'Download';
-  const ctaButtonClass = 'inline-flex h-14 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full px-9 min-w-[220px] max-w-full text-[17px] font-bold text-white shadow-md transition-all duration-200 hover:opacity-90 disabled:opacity-60';
-
+const ctaButtonClass =
+  'inline-flex h-14 shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-full px-9 min-w-[220px] max-w-full text-[17px] font-bold text-white shadow-md transition-all duration-200 hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60';
   return (
     <div className="mx-auto  w-full max-w-[720px] rounded-2xl border-2 border-dashed px-6 sm:px-10 py-8 sm:py-10 text-center transition-all"
       style={{ borderColor: dragging ? primaryColor : `${primaryColor}55`, backgroundColor: dragging ? `${primaryColor}08` : '#fafafa' }}
@@ -898,7 +898,7 @@ const resetFlow = () => {
         </div>
       )}
 
-      <div className="mt-6 flex justify-center">
+      <div className="mt-6 flex justify-center cursor-pointer">
         {result && result.url ? (
           <a href={result.url} download={result.filename} className={ctaButtonClass} style={{ backgroundColor: primaryColor }}>
             <Download className="size-5 shrink-0" /><span>{downloadLabel}</span>
@@ -916,7 +916,7 @@ const resetFlow = () => {
             ) : (<span>{actionLabel}</span>)}
           </button>
         ) : (
-          <button type="button" onClick={() => fileInputRef.current?.click()} className={ctaButtonClass} style={{ backgroundColor: primaryColor }}>
+          <button className="cursor-pointer" type="button" onClick={() => fileInputRef.current?.click()} className={ctaButtonClass} style={{ backgroundColor: primaryColor }}>
             <Plus className="size-5 shrink-0" /><span>{isMultiFile ? 'Choose files' : 'Choose file'}</span>
           </button>
         )}
