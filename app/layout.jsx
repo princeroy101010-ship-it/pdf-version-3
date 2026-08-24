@@ -3,6 +3,7 @@ import { IBM_Plex_Sans } from "next/font/google";
 import { AuthProvider } from "@/context/auth-context";
 import AIChatBox from "@/components/aichatbox";
 import { ThemeProvider } from "@/context/theme-context";
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 const ibmPlexSans = IBM_Plex_Sans({
   weight: ["400", "500", "600", "700"],
@@ -10,11 +11,15 @@ const ibmPlexSans = IBM_Plex_Sans({
   variable: "--font-ibm-plex-sans",
   display: "swap",
 });
+
 const THEME = {
   primary: "#D24726",
   light: "#FDF0EC",
 };
+
 const SITE_URL = "https://freepdfconvert.io";
+
+const GA_MEASUREMENT_ID = "G-XXXXXXXXXX";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -81,33 +86,33 @@ export const metadata = {
     images: ["/og-image.png"],
   },
 
-
-
   icons: {
     icon: [
       {
-        url: '/favicon.svg',
-        type: 'image/svg+xml',
+        url: "/favicon.svg",
+        type: "image/svg+xml",
       },
       {
-        url: '/favicon-96x96.png',
-        type: 'image/png',
-        sizes: '96x96',
+        url: "/favicon-96x96.png",
+        type: "image/png",
+        sizes: "96x96",
       },
       {
-        url: '/favicon.ico',
-        type: 'image/x-icon',
+        url: "/favicon.ico",
+        type: "image/x-icon",
       },
     ],
+
     apple: [
       {
-        url: '/apple-touch-icon.png',
-        sizes: '180x180',
-        type: 'image/png',
+        url: "/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
       },
     ],
   },
-  manifest: '/site.webmanifest',
+
+  manifest: "/site.webmanifest",
 };
 
 export const viewport = {
@@ -117,7 +122,6 @@ export const viewport = {
 };
 
 export default function RootLayout({ children }) {
-  
   return (
     <html lang="en" className={ibmPlexSans.variable}>
       <body
@@ -126,14 +130,15 @@ export default function RootLayout({ children }) {
             '"IBM Plex Sans", var(--font-ibm-plex-sans), sans-serif',
         }}
       >
-                <ThemeProvider defaultTheme={THEME}>
+        <ThemeProvider defaultTheme={THEME}>
+          <AuthProvider>
+            {children}
+            <AIChatBox />
+          </AuthProvider>
+        </ThemeProvider>
 
-        <AuthProvider>{children}
-          <AIChatBox  />
-
-        </AuthProvider>
-                </ThemeProvider>
-
+        {/* Google Analytics 4 */}
+        <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
       </body>
     </html>
   );

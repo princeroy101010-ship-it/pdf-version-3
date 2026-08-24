@@ -41,6 +41,7 @@ const columns = [
       { label: "Privacy Policy", to: "/privacy-policy" },
       { label: "Terms of Service", to: "/terms" },
       { label: "Contact Us", to: "/contact" },
+      { label: "About Us", to: "/about-us" },
     ],
   },
 ];
