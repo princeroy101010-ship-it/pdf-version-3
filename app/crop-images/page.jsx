@@ -7,7 +7,7 @@ import { FAQ_crop_images, FAQS } from '@/components/faq/Faqcrop-images';
 import { ToolsGrid } from '@/components/tools-grid';
 import { PageThemeSync } from '@/context/theme-context';
 
-const SITE_URL = 'https://YOURDOMAIN.com';
+const SITE_URL = 'https://freepdfconvert.io';
 const PAGE_URL = `${SITE_URL}/crop-images`;
 
 export const metadata = {

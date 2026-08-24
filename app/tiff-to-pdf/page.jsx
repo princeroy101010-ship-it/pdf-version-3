@@ -50,7 +50,7 @@ function JsonLd() {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
-        name: 'Your Site Name',
+        name: 'https://freepdfconvert.io',
       },
 
       {
@@ -193,7 +193,7 @@ export const metadata = {
     title: 'TIFF to PDF Converter – Convert TIFF to PDF Online Free',
     description:
       'Convert TIFF and TIF files to PDF online. Support multi-page TIFF files and combine multiple images into one PDF.',
-    siteName: 'Your Site Name',
+    siteName: 'https://freepdfconvert.io',
     locale: 'en_US',
   },
 

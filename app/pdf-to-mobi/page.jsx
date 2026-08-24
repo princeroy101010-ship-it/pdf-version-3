@@ -61,9 +61,9 @@ const structuredData = {
   "@graph": [
     {
       "@type": "WebApplication",
-      "@id": "https://YOURDOMAIN.com/pdf-to-mobi#application",
+      "@id": "https://freepdfconvert.io/pdf-to-mobi#application",
       name: "PDF to MOBI Converter",
-      url: "https://YOURDOMAIN.com/pdf-to-mobi",
+      url: "https://freepdfconvert.io/pdf-to-mobi",
       description:
         "Online PDF to MOBI converter for converting PDF documents into MOBI eBook files.",
       applicationCategory: "UtilitiesApplication",
@@ -71,25 +71,25 @@ const structuredData = {
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://YOURDOMAIN.com/pdf-to-mobi#breadcrumb",
+      "@id": "https://freepdfconvert.io/pdf-to-mobi#breadcrumb",
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://YOURDOMAIN.com/",
+          item: "https://freepdfconvert.io/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "PDF Tools",
-          item: "https://YOURDOMAIN.com/pdf-tools",
+          item: "https://freepdfconvert.io/pdf-tools",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "PDF to MOBI",
-          item: "https://YOURDOMAIN.com/pdf-to-mobi",
+          item: "https://freepdfconvert.io/pdf-to-mobi",
         },
       ],
     },

@@ -34,7 +34,7 @@ export const metadata = {
     title: 'Reorder PDF Pages Online Free | PDF Page Reorder Tool',
     description:
       'Reorder PDF pages online for free. Rearrange pages in any order and download your reordered PDF instantly.',
-    siteName: 'YOUR SITE NAME',
+    siteName: 'https://freepdfconvert.io',
   },
 
   twitter: {

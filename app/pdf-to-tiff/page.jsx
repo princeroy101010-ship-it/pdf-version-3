@@ -13,7 +13,7 @@ const SITE_URL =
 const PAGE_PATH = '/pdf-to-tiff';
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
-const SITE_NAME = 'YOUR SITE NAME';
+const SITE_NAME = 'https://freepdfconvert.io';
 
 export const metadata = {
   title: 'PDF to TIFF Converter — Convert PDF to TIFF Online Free',

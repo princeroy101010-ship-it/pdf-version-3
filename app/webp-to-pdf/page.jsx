@@ -78,7 +78,7 @@ export const metadata = {
     title: 'WEBP to PDF Converter – Convert WEBP to PDF Online',
     description:
       'Convert one or multiple WEBP images to PDF online. Arrange your images and create a PDF quickly without installing software.',
-    siteName: 'YOUR SITE NAME',
+    siteName: 'https://freepdfconvert.io',
   },
 
   twitter: {
@@ -131,7 +131,7 @@ const jsonLd = [
       '@type': 'WebSite',
       '@id': `${SITE_URL}#website`,
       url: SITE_URL,
-      name: 'YOUR SITE NAME',
+      name: 'https://freepdfconvert.io',
     },
     breadcrumb: {
       '@id': `${PAGE_URL}#breadcrumb`,

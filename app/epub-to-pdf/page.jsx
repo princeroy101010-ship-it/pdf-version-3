@@ -89,7 +89,7 @@ const jsonLd = {
       inLanguage: 'en-US',
       isPartOf: {
         '@type': 'WebSite',
-        name: 'Your Site Name',
+        name: 'https://freepdfconvert.io',
         url: '/',
       },
     },

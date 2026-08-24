@@ -44,7 +44,7 @@ export const metadata = {
       'Convert ODT files to PDF online for free. Fast conversion from OpenOffice and LibreOffice documents to PDF.',
     url: `${SITE_URL}/odt-to-pdf`,
     type: 'website',
-    siteName: 'YOUR SITE NAME'
+    siteName: 'https://freepdfconvert.io'
   },
   twitter: {
     card: 'summary_large_image',

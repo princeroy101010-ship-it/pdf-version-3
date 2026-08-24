@@ -7,7 +7,7 @@ import { ToolsGrid } from '@/components/tools-grid';
 import { FAQ_encrypt_pdf,FAQS } from '@/components/faq/Faqencrypt-pdf';
 import { PageThemeSync } from '@/context/theme-context';
 
-const SITE_URL = 'https://YOURDOMAIN.com';
+const SITE_URL = 'https://freepdfconvert.io';
 
 export const metadata = {
   title: 'Encrypt PDF Online Free — Password Protect PDF Files',

@@ -48,7 +48,7 @@ export const metadata = {
     title: 'PDF Optimizer — Optimize PDF Files Online Free',
     description:
       'Optimize PDF files online for faster web viewing and efficient documents with our free PDF optimizer.',
-    siteName: 'YOUR SITE NAME',
+    siteName: 'https://freepdfconvert.io',
   },
 
   twitter: {
@@ -103,7 +103,7 @@ const jsonLd = {
         '@type': 'WebSite',
         '@id': `${SITE_URL}#website`,
         url: SITE_URL,
-        name: 'YOUR SITE NAME',
+        name: 'https://freepdfconvert.io',
       },
       breadcrumb: {
         '@id': `${PAGE_URL}#breadcrumb`,

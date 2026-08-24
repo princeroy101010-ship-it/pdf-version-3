@@ -8,7 +8,7 @@ import { ToolsGrid } from '@/components/tools-grid';
 import { PageThemeSync } from '@/context/theme-context';
 
 const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://YOURDOMAIN.com';
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://freepdfconvert.io';
 
 const PAGE_URL = `${SITE_URL}/convert-images`;
 

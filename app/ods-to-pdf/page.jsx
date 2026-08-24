@@ -8,7 +8,7 @@ import { ToolsGrid } from '@/components/tools-grid';
 import { InternalResourceLinks } from "@/components/internal-resource-links";
 import { PageThemeSync } from '@/context/theme-context';
 
-const SITE_URL = 'https://YOURDOMAIN.com';
+const SITE_URL = 'https://freepdfconvert.io';
 const PAGE_URL = `${SITE_URL}/ods-to-pdf`;
 
 export const metadata = {

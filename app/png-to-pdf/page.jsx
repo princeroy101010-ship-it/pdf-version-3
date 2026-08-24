@@ -54,7 +54,7 @@ function JsonLd() {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
-        name: 'Your Site Name',
+        name: 'https://freepdfconvert.io',
       },
       {
         '@type': 'WebPage',
@@ -187,7 +187,7 @@ export const metadata = {
     title: 'PNG to PDF Converter – Convert PNG to PDF Online Free',
     description:
       'Convert PNG images to PDF online for free. Combine multiple PNG files, choose your layout, and download your PDF.',
-    siteName: 'Your Site Name',
+    siteName: 'https://freepdfconvert.io',
     locale: 'en_US',
   },
 

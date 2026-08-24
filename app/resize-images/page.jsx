@@ -210,7 +210,7 @@ export const metadata = {
     title: 'Resize Images Online | Free JPG, PNG & WEBP Resizer',
     description:
       'Resize images online by pixels, width, height, or percentage. Batch resize JPG, PNG, and WEBP images for free.',
-    siteName: 'YOUR SITE NAME',
+    siteName: 'https://freepdfconvert.io',
   },
 
   twitter: {

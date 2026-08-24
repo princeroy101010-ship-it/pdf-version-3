@@ -7,7 +7,7 @@ import { ToolsGrid } from '@/components/tools-grid';
 import { FAQ_highlight_pdf,FAQS } from '@/components/faq/Faqhighlight-pdf';
 import { PageThemeSync } from '@/context/theme-context';
 
-const SITE_NAME = 'Your Site Name';
+const SITE_NAME = 'https://freepdfconvert.io';
 const PAGE_URL = '/highlight-pdf';
 
 export const metadata = {

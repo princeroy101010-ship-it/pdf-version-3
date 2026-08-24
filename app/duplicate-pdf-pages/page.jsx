@@ -17,7 +17,7 @@ import { PageThemeSync } from "@/context/theme-context";
 // IMPORTANT:
 // Set NEXT_PUBLIC_SITE_URL in your production environment.
 // Example:
-// NEXT_PUBLIC_SITE_URL=https://yourdomain.com
+// NEXT_PUBLIC_SITE_URL=https://freepdfconvert.io
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://example.com";
@@ -25,7 +25,7 @@ const SITE_URL =
 const PAGE_PATH = "/duplicate-pdf-pages";
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
-const SITE_NAME = "Your Site Name";
+const SITE_NAME = "https://freepdfconvert.io";
 
 
 // ============================================================

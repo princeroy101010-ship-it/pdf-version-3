@@ -44,7 +44,7 @@ export const metadata = {
     description: PAGE_DESCRIPTION,
     url: PAGE_URL,
     type: 'website',
-    siteName: 'Your Site Name',
+    siteName: 'https://freepdfconvert.io',
   },
 
   twitter: {
