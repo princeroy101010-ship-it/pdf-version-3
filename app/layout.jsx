@@ -4,6 +4,7 @@ import { AuthProvider } from "@/context/auth-context";
 import AIChatBox from "@/components/aichatbox";
 import { ThemeProvider } from "@/context/theme-context";
 import { GoogleAnalytics } from "@next/third-parties/google";
+import Script from "next/script";
 
 const ibmPlexSans = IBM_Plex_Sans({
   weight: ["400", "500", "600", "700"],
@@ -130,6 +131,11 @@ export default function RootLayout({ children }) {
             '"IBM Plex Sans", var(--font-ibm-plex-sans), sans-serif',
         }}
       >
+        <Script
+  async
+  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3052396334367957"
+  crossorigin="anonymous">
+</Script>
         <ThemeProvider defaultTheme={THEME}>
           <AuthProvider>
             {children}
