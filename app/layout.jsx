@@ -136,6 +136,20 @@ export default function RootLayout({ children }) {
   src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3052396334367957"
   crossorigin="anonymous">
 </Script>
+ <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-X7HW9F8FV6"
+          strategy="afterInteractive"
+        />
+
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-X7HW9F8FV6');
+          `}
+        </Script>
         <ThemeProvider defaultTheme={THEME}>
           <AuthProvider>
             {children}

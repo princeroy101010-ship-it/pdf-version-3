@@ -86,7 +86,7 @@ npm install
 npm run dev
 ```
 
-Then open `http://localhost:3000`.
+Then open `https://www.resourcepool-pool.shop`.
 
 ## All routes (static)
 

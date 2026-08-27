@@ -4508,6 +4508,1482 @@ export const SAMPLE_FORMATS = [
     },
   ],
 },
+{
+  slug: "svg",
+
+  label: "SVG",
+
+  shortLabel: "SVG sample files",
+
+  title: "Free SVG Sample Download – Sample SVG Files",
+
+  intro:
+    "Download free SVG sample files in different dimensions for testing vector graphics, SVG uploads, image viewers, website graphics, converters and other SVG tools.",
+
+  description:
+    "Download free SVG sample files for testing, development and vector graphics processing. Choose from 640x426, 1280x853, 1920x1280 and 5184x3456 SVG samples for uploads, previews, conversion, rendering and web development.",
+
+  seo: {
+    primaryKeyword: "free SVG sample download",
+
+    secondaryKeywords: [
+      "sample SVG download",
+      "free sample SVG files",
+      "sample SVG file download",
+      "SVG sample files",
+      "SVG files for testing",
+      "SVG test file",
+      "sample SVG image",
+      "SVG vector image download",
+      "SVG files for development",
+      "download SVG sample files",
+    ],
+
+    useCases: [
+      "SVG upload testing",
+      "SVG rendering testing",
+      "vector graphics testing",
+      "SVG viewer testing",
+      "SVG conversion testing",
+      "website graphics testing",
+      "SVG file validation",
+      "browser SVG testing",
+    ],
+  },
+
+  content: {
+    heading:
+      "Free SVG Sample Files for Testing",
+
+    paragraphs: [
+      "These free SVG sample files are useful when you need a real Scalable Vector Graphics file to test an application, website or image-processing workflow. Download a sample SVG file and use it to test uploads, browser rendering, SVG viewers, converters, image processing and other vector graphics tools.",
+
+      "The collection includes SVG samples in several dimensions, from a 640x426 SVG file to a high-resolution 5184x3456 SVG sample. Different SVG dimensions can help you test responsive graphics, rendering performance, upload workflows and how your application handles scalable vector images.",
+    ],
+
+    sizeHeading:
+      "Download SVG Sample Files by Dimensions",
+
+    sizeIntro:
+      "Choose an SVG sample based on the type of testing you need to perform. Smaller SVG files are useful for quick upload and browser rendering tests, while larger SVG dimensions can help with testing responsive layouts, high-resolution graphics, rendering performance and image processing.",
+
+    useCasesHeading:
+      "Common Uses for Sample SVG Files",
+
+    useCasesIntro:
+      "Sample SVG downloads can be useful for developers, QA testers, web designers, graphic designers and anyone working with vector graphics. Use these files to test SVG upload forms, browser rendering, responsive graphics, converters, image processors and other SVG utilities.",
+
+    useCases: [
+      "Testing SVG upload forms and file validation",
+      "Testing SVG graphics in web browsers",
+      "Testing SVG rendering and responsive layouts",
+      "Testing SVG-to-PNG and other image conversion",
+      "Testing vector image processing workflows",
+      "Testing SVG previews and viewers",
+      "Testing high-resolution SVG graphics",
+    ],
+
+    howToHeading:
+      "How to Download a Sample SVG File",
+
+    howToSteps: [
+      "Choose the SVG sample dimensions you need.",
+      "Click the Download button next to the sample SVG file.",
+      "Save the SVG file to your device or testing environment.",
+      "Use the sample SVG file to test your application, browser, image viewer, converter or vector graphics workflow.",
+    ],
+  },
+
+  faqs: [
+    {
+      question:
+        "Where can I download free SVG sample files?",
+
+      answer:
+        "You can download free SVG sample files from FreePDFConvert. Choose an SVG sample by dimensions above and click the Download button.",
+    },
+
+    {
+      question:
+        "What are sample SVG files used for?",
+
+      answer:
+        "Sample SVG files can be used to test vector graphics, website uploads, browser rendering, responsive designs, SVG viewers, image converters, file validation and other SVG-related software.",
+    },
+
+    {
+      question:
+        "Can I use these sample SVG files for testing?",
+
+      answer:
+        "Yes. These sample SVG files are provided as downloadable test files for development, testing, web graphics, vector image utilities, upload validation and SVG-processing workflows.",
+    },
+
+    {
+      question:
+        "What SVG sample dimensions are available?",
+
+      answer:
+        "The available SVG samples currently include 640x426, 1280x853, 1920x1280 and 5184x3456 dimensions.",
+    },
+
+    {
+      question:
+        "What is an SVG file?",
+
+      answer:
+        "SVG stands for Scalable Vector Graphics. It is a vector image format that can be scaled to different sizes without losing quality and is commonly used for websites, icons, illustrations and graphics.",
+    },
+
+    {
+      question:
+        "Can I use SVG sample files to test image converters?",
+
+      answer:
+        "Yes. SVG sample files can be used to test image conversion workflows such as SVG to PNG, SVG to JPG and other supported image formats.",
+    },
+  ],
+
+  files: [
+    {
+      filename: "sample-svg-1.svg",
+
+      extension: "SVG",
+
+      size: "640x426",
+
+      description:
+        "640x426 SVG sample file for quick vector graphics testing, SVG uploads, browser rendering and basic image processing.",
+
+      downloadUrl:
+        "/samples-files/svg/sample-svg-1.svg",
+
+      slug: "svg",
+    },
+
+    {
+      filename: "sample-svg-2.svg",
+
+      extension: "SVG",
+
+      size: "1280x853",
+
+      description:
+        "1280x853 SVG sample file for testing vector image uploads, responsive graphics, browser previews and SVG conversion tools.",
+
+      downloadUrl:
+        "/samples-files/svg/sample-svg-2.svg",
+
+      slug: "svg",
+    },
+
+    {
+      filename: "sample-svg-3.svg",
+
+      extension: "SVG",
+
+      size: "1920x1280",
+
+      description:
+        "1920x1280 SVG sample file for testing larger vector graphics, SVG rendering, image conversion and web development workflows.",
+
+      downloadUrl:
+        "/samples-files/svg/sample-svg-3.svg",
+
+      slug: "svg",
+    },
+
+    {
+      filename: "sample-svg-4.svg",
+
+      extension: "SVG",
+
+      size: "5184x3456",
+
+      description:
+        "5184x3456 SVG sample file for testing high-resolution vector graphics, large SVG rendering, conversion and image processing performance.",
+
+      downloadUrl:
+        "/samples-files/svg/sample-svg-4.svg",
+
+      slug: "svg",
+    },
+  ],
+},
+
+{
+  slug: "pptx",
+
+  label: "PPTX",
+
+  shortLabel: "PPTX sample files",
+
+  title: "Free PPTX Sample Download – Sample PowerPoint Files",
+
+  intro:
+    "Download free PPTX sample files in different sizes for testing Microsoft PowerPoint presentations, file uploads, presentation viewers, converters, previews and other PPTX tools.",
+
+  description:
+    "Download free PPTX sample files for testing, development and presentation processing. Choose from 31 KB, 2.6 MB, 8.2 MB, 13.8 MB and 21.5 MB PowerPoint samples for uploads, previews, conversion, presentation viewers and application testing.",
+
+  seo: {
+    primaryKeyword: "free PPTX sample download",
+
+    secondaryKeywords: [
+      "sample PPTX download",
+      "free sample PPTX files",
+      "sample PPTX file download",
+      "PPTX sample files",
+      "PPTX files for testing",
+      "PPTX test file",
+      "PowerPoint sample file download",
+      "PowerPoint files for testing",
+      "sample PowerPoint presentations",
+      "download PPTX sample files",
+    ],
+
+    useCases: [
+      "PPTX upload testing",
+      "Microsoft PowerPoint testing",
+      "PowerPoint presentation testing",
+      "PPTX viewer testing",
+      "PPTX conversion testing",
+      "presentation processing",
+      "PPTX parser testing",
+      "file size limit testing",
+    ],
+  },
+
+  content: {
+    heading:
+      "Free PPTX Sample Files for Testing",
+
+    paragraphs: [
+      "These free PPTX sample files are useful when you need a real Microsoft PowerPoint presentation to test an application, website or presentation-processing workflow. Download a sample PPTX file and use it to test uploads, presentation viewers, previews, converters, parsers and other PowerPoint utilities.",
+
+      "The collection includes PPTX samples in several file sizes, from a lightweight 31 KB PowerPoint presentation to a larger 21.5 MB PPTX file. Different file sizes can help you test upload limits, presentation processing performance and how your application handles larger PowerPoint presentations.",
+    ],
+
+    sizeHeading:
+      "Download PPTX Sample Files by Size",
+
+    sizeIntro:
+      "Choose a PPTX sample based on the type of testing you need to perform. Smaller PowerPoint files are useful for quick upload and presentation viewer tests, while larger PPTX files can help with testing file-size limits, conversion performance, presentation rendering and document processing.",
+
+    useCasesHeading:
+      "Common Uses for Sample PPTX Files",
+
+    useCasesIntro:
+      "Sample PPTX downloads can be useful for developers, QA testers, students, businesses and anyone working with Microsoft PowerPoint or presentation software. Use these files to test PowerPoint upload forms, presentation viewers, file converters, previews, parsers and other PPTX utilities.",
+
+    useCases: [
+      "Testing PPTX upload forms and file size limits",
+      "Testing PowerPoint presentation viewers and previews",
+      "Testing PPTX-to-PDF and other presentation conversion",
+      "Testing presentation processing workflows",
+      "Testing PPTX parsing and content extraction",
+      "Testing PowerPoint presentation validation",
+      "Testing larger PowerPoint presentation uploads",
+    ],
+
+    howToHeading:
+      "How to Download a Sample PPTX File",
+
+    howToSteps: [
+      "Choose the PPTX sample file size you need.",
+      "Click the Download button next to the sample PPTX file.",
+      "Save the PowerPoint presentation to your device or testing environment.",
+      "Use the sample PPTX file to test your application, presentation viewer, converter, parser or presentation-processing workflow.",
+    ],
+  },
+
+  faqs: [
+    {
+      question:
+        "Where can I download free PPTX sample files?",
+
+      answer:
+        "You can download free PPTX sample files from FreePDFConvert. Choose a PPTX sample by file size above and click the Download button.",
+    },
+
+    {
+      question:
+        "What are sample PPTX files used for?",
+
+      answer:
+        "Sample PPTX files can be used to test PowerPoint presentation uploads, viewers, previews, converters, parsers, presentation processing systems and other PPTX-related software.",
+    },
+
+    {
+      question:
+        "Can I use these sample PPTX files for testing?",
+
+      answer:
+        "Yes. These sample PPTX files are provided as downloadable test files for development, testing, presentation utilities, upload validation, conversion and presentation-processing workflows.",
+    },
+
+    {
+      question:
+        "What PPTX sample sizes are available?",
+
+      answer:
+        "The available PPTX samples currently include 31 KB, 2.6 MB, 8.2 MB, 13.8 MB and 21.5 MB files.",
+    },
+
+    {
+      question:
+        "What is a PPTX file?",
+
+      answer:
+        "A PPTX file is a Microsoft PowerPoint presentation format used to store slides, text, images, charts, tables, animations and other presentation content.",
+    },
+
+    {
+      question:
+        "Can I use PPTX sample files to test PowerPoint converters?",
+
+      answer:
+        "Yes. PPTX sample files can be used to test presentation conversion workflows such as PPTX to PDF, PPTX to images and other supported presentation formats.",
+    },
+  ],
+
+  files: [
+    {
+      filename: "sample-pptx-31kb.pptx",
+
+      extension: "PPTX",
+
+      size: "31 KB",
+
+      description:
+        "31 KB PPTX sample file for quick PowerPoint upload testing, presentation previews, viewer checks and basic PPTX processing.",
+
+      downloadUrl:
+        "/samples-files/pptx/sample-pptx-31kb.pptx",
+
+      slug: "pptx",
+    },
+
+    {
+      filename: "sample-pptx-2.6mb.pptx",
+
+      extension: "PPTX",
+
+      size: "2.6 MB",
+
+      description:
+        "2.6 MB PPTX sample file for testing PowerPoint uploads, presentation previews, viewers, converters and document processing tools.",
+
+      downloadUrl:
+        "/samples-files/pptx/sample-pptx-2.6mb.pptx",
+
+      slug: "pptx",
+    },
+
+    {
+      filename: "sample-pptx-8.2mb.pptx",
+
+      extension: "PPTX",
+
+      size: "8.2 MB",
+
+      description:
+        "8.2 MB PPTX sample file for testing presentation processing, PowerPoint conversion, uploads and browser-based presentation tools.",
+
+      downloadUrl:
+        "/samples-files/pptx/sample-pptx-8.2mb.pptx",
+
+      slug: "pptx",
+    },
+
+    {
+      filename: "sample-pptx-13.8mb.pptx",
+
+      extension: "PPTX",
+
+      size: "13.8 MB",
+
+      description:
+        "13.8 MB PPTX sample file for testing larger PowerPoint presentation uploads, viewers, conversion tools and processing performance.",
+
+      downloadUrl:
+        "/samples-files/pptx/sample-pptx-13.8mb.pptx",
+
+      slug: "pptx",
+    },
+
+    {
+      filename: "sample-pptx-21.5mb.pptx",
+
+      extension: "PPTX",
+
+      size: "21.5 MB",
+
+      description:
+        "21.5 MB PPTX sample file for testing large PowerPoint presentation uploads, file size limits, PPTX conversion and processing performance.",
+
+      downloadUrl:
+        "/samples-files/pptx/sample-pptx-21.5mb.pptx",
+
+      slug: "pptx",
+    },
+  ],
+},
+
+{
+  slug: "ppt",
+
+  label: "PPT",
+
+  shortLabel: "PPT sample files",
+
+  title: "Free PPT Sample Download – Sample PowerPoint Files",
+
+  intro:
+    "Download free PPT sample files in different sizes for testing Microsoft PowerPoint presentations, file uploads, presentation viewers, converters, previews and other PPT tools.",
+
+  description:
+    "Download free PPT sample files for testing, development and presentation processing. Choose from small, medium and large PowerPoint PPT samples for uploads, previews, conversion, presentation viewers and application testing.",
+
+  seo: {
+    primaryKeyword: "free PPT sample download",
+
+    secondaryKeywords: [
+      "sample PPT download",
+      "free sample PPT files",
+      "sample PPT file download",
+      "PPT sample files",
+      "PPT files for testing",
+      "PPT test file",
+      "PowerPoint sample file download",
+      "PowerPoint files for testing",
+      "sample PowerPoint presentation",
+      "download PPT sample files",
+    ],
+
+    useCases: [
+      "PPT upload testing",
+      "Microsoft PowerPoint testing",
+      "PowerPoint presentation testing",
+      "PPT viewer testing",
+      "PPT conversion testing",
+      "presentation processing",
+      "PPT parser testing",
+      "file size limit testing",
+    ],
+  },
+
+  content: {
+    heading:
+      "Free PPT Sample Files for Testing",
+
+    paragraphs: [
+      "These free PPT sample files are useful when you need a real Microsoft PowerPoint presentation to test an application, website or presentation-processing workflow. Download a sample PPT file and use it to test uploads, presentation viewers, previews, converters, parsers and other PowerPoint utilities.",
+
+      "The collection includes small, medium and large PPT sample files to help you test different presentation file sizes. Different file sizes can help you test upload limits, presentation processing performance, conversion workflows and how your application handles PowerPoint presentations.",
+    ],
+
+    sizeHeading:
+      "Download PPT Sample Files by Size",
+
+    sizeIntro:
+      "Choose a PPT sample based on the type of testing you need to perform. Smaller PowerPoint presentations are useful for quick upload and viewer tests, while medium and large PPT files can help with testing file-size limits, conversion performance, presentation rendering and document processing.",
+
+    useCasesHeading:
+      "Common Uses for Sample PPT Files",
+
+    useCasesIntro:
+      "Sample PPT downloads can be useful for developers, QA testers, students, businesses and anyone working with Microsoft PowerPoint or presentation software. Use these files to test PowerPoint upload forms, presentation viewers, file converters, previews, parsers and other PPT utilities.",
+
+    useCases: [
+      "Testing PPT upload forms and file size limits",
+      "Testing PowerPoint presentation viewers and previews",
+      "Testing PPT-to-PDF and other presentation conversion",
+      "Testing presentation processing workflows",
+      "Testing PPT parsing and content extraction",
+      "Testing PowerPoint presentation validation",
+      "Testing different PowerPoint presentation file sizes",
+    ],
+
+    howToHeading:
+      "How to Download a Sample PPT File",
+
+    howToSteps: [
+      "Choose the PPT sample file size you need.",
+      "Click the Download button next to the sample PPT file.",
+      "Save the PowerPoint presentation to your device or testing environment.",
+      "Use the sample PPT file to test your application, presentation viewer, converter, parser or presentation-processing workflow.",
+    ],
+  },
+
+  faqs: [
+    {
+      question:
+        "Where can I download free PPT sample files?",
+
+      answer:
+        "You can download free PPT sample files from FreePDFConvert. Choose a PPT sample by file size above and click the Download button.",
+    },
+
+    {
+      question:
+        "What are sample PPT files used for?",
+
+      answer:
+        "Sample PPT files can be used to test PowerPoint presentation uploads, viewers, previews, converters, parsers, presentation processing systems and other PPT-related software.",
+    },
+
+    {
+      question:
+        "Can I use these sample PPT files for testing?",
+
+      answer:
+        "Yes. These sample PPT files are provided as downloadable test files for development, testing, presentation utilities, upload validation, conversion and presentation-processing workflows.",
+    },
+
+    {
+      question:
+        "What PPT sample sizes are available?",
+
+      answer:
+        "The available PPT samples currently include small, medium and large PowerPoint presentation files.",
+    },
+
+    {
+      question:
+        "What is a PPT file?",
+
+      answer:
+        "A PPT file is a Microsoft PowerPoint presentation format used to store slides, text, images, charts, tables and other presentation content. PPT is the older PowerPoint presentation format compared with PPTX.",
+    },
+
+    {
+      question:
+        "What is the difference between PPT and PPTX?",
+
+      answer:
+        "PPT is the older Microsoft PowerPoint presentation format, while PPTX is the newer XML-based PowerPoint format used by modern versions of Microsoft Office.",
+    },
+
+    {
+      question:
+        "Can I use PPT sample files to test PowerPoint converters?",
+
+      answer:
+        "Yes. PPT sample files can be used to test presentation conversion workflows such as PPT to PDF, PPT to images and other supported presentation formats.",
+    },
+  ],
+
+  files: [
+    {
+      filename: "sample-large-ppt.ppt",
+
+      extension: "PPT",
+
+      size: "5.1 MB",
+
+      description:
+        "Large PPT sample file for testing PowerPoint presentation uploads, large presentation viewers, conversion tools and processing performance.",
+
+      downloadUrl:
+        "/samples-files/ppt/sample-large-ppt.ppt",
+
+      slug: "ppt",
+    },
+
+    {
+      filename: "sample-medium-ppt.ppt",
+
+      extension: "PPT",
+
+      size: "1.9 MB",
+
+      description:
+        "Medium PPT sample file for testing PowerPoint uploads, presentation previews, viewers, converters and document processing tools.",
+
+      downloadUrl:
+        "/samples-files/ppt/sample-medium-ppt.ppt",
+
+      slug: "ppt",
+    },
+
+    {
+      filename: "sample-small-ppt.ppt",
+
+      extension: "PPT",
+
+      size: "1.2 MB",
+
+      description:
+        "Small PPT sample file for quick PowerPoint upload testing, presentation previews, viewer checks and basic PPT processing.",
+
+      downloadUrl:
+        "/samples-files/ppt/sample-small-ppt.ppt",
+
+      slug: "ppt",
+    },
+  ],
+},
+
+{
+  slug: "rtf",
+
+  label: "RTF",
+
+  shortLabel: "RTF sample files",
+
+  title: "Free RTF Sample Download – Sample Rich Text Files",
+
+  intro:
+    "Download free RTF sample files in different sizes for testing Rich Text Format documents, file uploads, document viewers, text extraction, converters and other RTF tools.",
+
+  description:
+    "Download free RTF sample files for testing, development and document processing. Choose from 11 KB, 51 KB, 101 KB, 501 KB, 1 MB and 5 MB RTF samples for uploads, previews, text processing, conversion and application testing.",
+
+  seo: {
+    primaryKeyword: "free RTF sample download",
+
+    secondaryKeywords: [
+      "sample RTF download",
+      "free sample RTF files",
+      "sample RTF file download",
+      "RTF sample files",
+      "RTF files for testing",
+      "RTF test file",
+      "Rich Text Format sample file",
+      "Rich Text Format files for testing",
+      "sample rich text document",
+      "download RTF sample files",
+    ],
+
+    useCases: [
+      "RTF upload testing",
+      "Rich Text Format testing",
+      "RTF document viewer testing",
+      "RTF conversion testing",
+      "document processing",
+      "RTF parser testing",
+      "text extraction testing",
+      "file size limit testing",
+    ],
+  },
+
+  content: {
+    heading:
+      "Free RTF Sample Files for Testing",
+
+    paragraphs: [
+      "These free RTF sample files are useful when you need a real Rich Text Format document to test an application, website or document-processing workflow. Download a sample RTF file and use it to test uploads, document viewers, text extraction, converters, parsers and other RTF utilities.",
+
+      "The collection includes RTF samples in several file sizes, from a lightweight 11 KB rich text document to a larger 5 MB RTF file. Different file sizes can help you test upload limits, document processing performance, text extraction and how your application handles Rich Text Format documents.",
+    ],
+
+    sizeHeading:
+      "Download RTF Sample Files by Size",
+
+    sizeIntro:
+      "Choose an RTF sample based on the type of testing you need to perform. Smaller RTF files are useful for quick upload and document viewer tests, while larger RTF files can help with testing file-size limits, conversion performance, text extraction and document processing.",
+
+    useCasesHeading:
+      "Common Uses for Sample RTF Files",
+
+    useCasesIntro:
+      "Sample RTF downloads can be useful for developers, QA testers, writers and anyone working with document software. Use these files to test RTF upload forms, document viewers, text extraction, file converters, document parsers and other Rich Text Format utilities.",
+
+    useCases: [
+      "Testing RTF upload forms and file size limits",
+      "Testing Rich Text Format document viewers and previews",
+      "Testing RTF-to-PDF and other document conversion",
+      "Testing document processing workflows",
+      "Testing RTF parsing and text extraction",
+      "Testing RTF document validation and compatibility",
+      "Testing larger rich text document uploads",
+    ],
+
+    howToHeading:
+      "How to Download a Sample RTF File",
+
+    howToSteps: [
+      "Choose the RTF sample file size you need.",
+      "Click the Download button next to the sample RTF file.",
+      "Save the Rich Text Format document to your device or testing environment.",
+      "Use the sample RTF file to test your application, document viewer, converter, parser or document-processing workflow.",
+    ],
+  },
+
+  faqs: [
+    {
+      question:
+        "Where can I download free RTF sample files?",
+
+      answer:
+        "You can download free RTF sample files from FreePDFConvert. Choose an RTF sample by file size above and click the Download button.",
+    },
+
+    {
+      question:
+        "What are sample RTF files used for?",
+
+      answer:
+        "Sample RTF files can be used to test Rich Text Format documents, uploads, viewers, text extraction, converters, parsers, document processing and compatibility across different document applications.",
+    },
+
+    {
+      question:
+        "Can I use these sample RTF files for testing?",
+
+      answer:
+        "Yes. These sample RTF files are provided as downloadable test files for development, testing, document utilities, upload validation, conversion and Rich Text Format processing workflows.",
+    },
+
+    {
+      question:
+        "What RTF sample sizes are available?",
+
+      answer:
+        "The available RTF samples currently include 11 KB, 51 KB, 101 KB, 501 KB, 1 MB and 5 MB files.",
+    },
+
+    {
+      question:
+        "What is an RTF file?",
+
+      answer:
+        "RTF stands for Rich Text Format. An RTF file is a document format that supports formatted text such as fonts, sizes, styles, colors and basic document formatting while providing compatibility with many word-processing applications.",
+    },
+
+    {
+      question:
+        "Can I use RTF sample files to test document converters?",
+
+      answer:
+        "Yes. RTF sample files can be used to test document conversion workflows such as RTF to PDF, RTF to DOCX and other supported document formats.",
+    },
+
+    {
+      question:
+        "Can RTF files be used to test text extraction?",
+
+      answer:
+        "Yes. RTF sample files can be used to test text extraction, document parsing, formatting handling and other text-processing workflows.",
+    },
+  ],
+
+  files: [
+    {
+      filename: "sample-rtf-11kb.rtf",
+
+      extension: "RTF",
+
+      size: "11 KB",
+
+      description:
+        "11 KB RTF sample file for quick upload testing, Rich Text Format document checks, text extraction and basic document processing.",
+
+      downloadUrl:
+        "/samples-files/rtf/sample-rtf-11kb.rtf",
+
+      slug: "rtf",
+    },
+
+    {
+      filename: "sample-rtf-51kb.rtf",
+
+      extension: "RTF",
+
+      size: "51 KB",
+
+      description:
+        "51 KB RTF sample file for testing document uploads, rich text previews, RTF parsers, converters and text-processing tools.",
+
+      downloadUrl:
+        "/samples-files/rtf/sample-rtf-51kb.rtf",
+
+      slug: "rtf",
+    },
+
+    {
+      filename: "sample-rtf-101kb.rtf",
+
+      extension: "RTF",
+
+      size: "101 KB",
+
+      description:
+        "101 KB RTF sample file for testing Rich Text Format processing, text extraction, document conversion and file uploads.",
+
+      downloadUrl:
+        "/samples-files/rtf/sample-rtf-101kb.rtf",
+
+      slug: "rtf",
+    },
+
+    {
+      filename: "sample-rtf-501kb.rtf",
+
+      extension: "RTF",
+
+      size: "501 KB",
+
+      description:
+        "501 KB RTF sample file for testing larger rich text document uploads, RTF conversion, parsing and document processing.",
+
+      downloadUrl:
+        "/samples-files/rtf/sample-rtf-501kb.rtf",
+
+      slug: "rtf",
+    },
+
+    {
+      filename: "sample-rtf-1mb.rtf",
+
+      extension: "RTF",
+
+      size: "1 MB",
+
+      description:
+        "1 MB RTF sample file for testing document uploads, Rich Text Format viewers, conversion tools, text extraction and processing performance.",
+
+      downloadUrl:
+        "/samples-files/rtf/sample-rtf-1mb.rtf",
+
+      slug: "rtf",
+    },
+
+    {
+      filename: "sample-rtf-5mb.rtf",
+
+      extension: "RTF",
+
+      size: "5 MB",
+
+      description:
+        "5 MB RTF sample file for testing large rich text document uploads, file size limits, RTF conversion and document processing performance.",
+
+      downloadUrl:
+        "/samples-files/rtf/sample-rtf-5mb.rtf",
+
+      slug: "rtf",
+    },
+  ],
+},
+
+{
+  slug: "wpd",
+
+  label: "WPD",
+
+  shortLabel: "WPD sample files",
+
+  title: "Free WPD Sample Download – Sample WordPerfect Files",
+
+  intro:
+    "Download free WPD sample files in different sizes for testing WordPerfect documents, file uploads, document viewers, converters, text extraction and other WPD tools.",
+
+  description:
+    "Download free WPD sample files for testing, development and document processing. Choose from different WordPerfect document sizes for uploads, previews, conversion, text extraction, document parsing and application testing.",
+
+  seo: {
+    primaryKeyword: "free WPD sample download",
+
+    secondaryKeywords: [
+      "sample WPD download",
+      "free sample WPD files",
+      "sample WPD file download",
+      "WPD sample files",
+      "WPD files for testing",
+      "WPD test file",
+      "WordPerfect sample file",
+      "WordPerfect files for testing",
+      "sample WordPerfect document",
+      "download WPD sample files",
+      "WordPerfect document sample",
+      "WPD document download",
+    ],
+
+    useCases: [
+      "WPD upload testing",
+      "WordPerfect document testing",
+      "WPD viewer testing",
+      "WPD conversion testing",
+      "document processing",
+      "WPD parser testing",
+      "text extraction testing",
+      "WordPerfect compatibility testing",
+      "file size limit testing",
+    ],
+  },
+
+  content: {
+    heading:
+      "Free WPD Sample Files for Testing",
+
+    paragraphs: [
+      "These free WPD sample files are useful when you need a real WordPerfect document to test an application, website or document-processing workflow. Download a sample WPD file and use it to test uploads, document viewers, converters, text extraction tools, parsers and other WordPerfect utilities.",
+
+      "The collection includes WPD samples in different file sizes to help you test document uploads, processing performance and application compatibility. Different file sizes can be useful for testing upload limits, document conversion, text extraction and how your software handles WordPerfect documents.",
+    ],
+
+    sizeHeading:
+      "Download WPD Sample Files by Size",
+
+    sizeIntro:
+      "Choose a WPD sample based on the type of testing you need to perform. Smaller WordPerfect documents are useful for quick upload and viewer tests, while larger WPD files can help with testing file-size limits, conversion performance, text extraction and document processing.",
+
+    useCasesHeading:
+      "Common Uses for Sample WPD Files",
+
+    useCasesIntro:
+      "Sample WPD downloads can be useful for developers, QA testers, document software developers and anyone working with WordPerfect documents. Use these files to test WPD upload forms, document viewers, file converters, text extraction, document parsers and other WPD utilities.",
+
+    useCases: [
+      "Testing WPD upload forms and file size limits",
+      "Testing WordPerfect document viewers and previews",
+      "Testing WPD-to-PDF and other document conversion",
+      "Testing WordPerfect document processing workflows",
+      "Testing WPD parsing and text extraction",
+      "Testing WPD document validation and compatibility",
+      "Testing larger WordPerfect document uploads",
+    ],
+
+    howToHeading:
+      "How to Download a Sample WPD File",
+
+    howToSteps: [
+      "Choose the WPD sample file size you need.",
+      "Click the Download button next to the sample WPD file.",
+      "Save the WordPerfect document to your device or testing environment.",
+      "Use the sample WPD file to test your application, document viewer, converter, parser or document-processing workflow.",
+    ],
+  },
+
+  faqs: [
+    {
+      question:
+        "Where can I download free WPD sample files?",
+
+      answer:
+        "You can download free WPD sample files from FreePDFConvert. Choose a WPD sample by file size above and click the Download button.",
+    },
+
+    {
+      question:
+        "What are sample WPD files used for?",
+
+      answer:
+        "Sample WPD files can be used to test WordPerfect document uploads, viewers, previews, converters, parsers, text extraction systems, document processing and other WPD-related software.",
+    },
+
+    {
+      question:
+        "Can I use these sample WPD files for testing?",
+
+      answer:
+        "Yes. These sample WPD files are provided as downloadable test files for development, testing, document utilities, upload validation, conversion and WordPerfect document-processing workflows.",
+    },
+
+    {
+      question:
+        "What is a WPD file?",
+
+      answer:
+        "A WPD file is a WordPerfect document file commonly used to store word-processing documents. WPD files can contain formatted text, paragraphs, tables and other document content.",
+    },
+
+    {
+      question:
+        "What is a WordPerfect document?",
+
+      answer:
+        "A WordPerfect document is a word-processing file created using Corel WordPerfect software. WPD is a common file extension associated with WordPerfect documents.",
+    },
+
+    {
+      question:
+        "Can I use WPD sample files to test document converters?",
+
+      answer:
+        "Yes. WPD sample files can be used to test document conversion workflows such as WPD to PDF, WPD to DOCX and other supported document formats.",
+    },
+
+    {
+      question:
+        "Can WPD sample files be used for text extraction testing?",
+
+      answer:
+        "Yes. WPD sample files can be used to test text extraction, document parsing, formatting handling and other WordPerfect document-processing workflows.",
+    },
+  ],
+
+  files: [
+    {
+      filename: "sample-wpd-501kb.wpd",
+
+      extension: "WPD",
+
+      size: "501 KB",
+
+      description:
+        "501 KB WPD sample file for quick WordPerfect document upload testing, previews, parsing and basic document processing.",
+
+      downloadUrl:
+        "/samples-files/wpd/sample-wpd-501kb.wpd",
+
+      slug: "wpd",
+    },
+
+    {
+      filename: "sample-wpd-1mb.wpd",
+
+      extension: "WPD",
+
+      size: "5 MB",
+
+      description:
+        "5 MB WPD sample file for testing WordPerfect uploads, document viewers, converters, text extraction and document processing tools.",
+
+      downloadUrl:
+        "/samples-files/wpd/sample-wpd-5mb.wpd",
+
+      slug: "wpd",
+    },
+
+    {
+      filename: "sample-wpd-51kb.wpd",
+
+      extension: "WPD",
+
+      size: "51 KB",
+
+      description:
+        "51 KB WPD sample file for testing WordPerfect document processing, conversion, uploads, parsing and browser-based document tools.",
+
+      downloadUrl:
+        "/samples-files/wpd/sample-wpd-51kb.wpd",
+
+      slug: "wpd",
+    },
+
+  
+
+  ],
+},
+{
+  slug: "md",
+
+  label: "MD",
+
+  shortLabel: "MD sample files",
+
+  title: "Free MD Sample Download – Sample Markdown Files",
+
+  intro:
+    "Download free MD sample files in different sizes for testing Markdown documents, README files, documentation, file uploads, Markdown parsers, converters and other MD tools.",
+
+  description:
+    "Download free MD sample files for testing, development and document processing. Choose from 11 KB, 101 KB and 1 MB Markdown samples for uploads, previews, Markdown rendering, parsing, conversion and application testing.",
+
+  seo: {
+    primaryKeyword: "free MD sample download",
+
+    secondaryKeywords: [
+      "sample MD download",
+      "free sample MD files",
+      "sample MD file download",
+      "MD sample files",
+      "MD files for testing",
+      "MD test file",
+      "Markdown sample file",
+      "Markdown files for testing",
+      "sample Markdown document",
+      "download Markdown sample files",
+      "Markdown test file",
+      "Markdown file download",
+    ],
+
+    useCases: [
+      "MD upload testing",
+      "Markdown document testing",
+      "Markdown parser testing",
+      "Markdown rendering testing",
+      "Markdown conversion testing",
+      "README file testing",
+      "documentation testing",
+      "text processing",
+      "file size limit testing",
+    ],
+  },
+
+  content: {
+    heading:
+      "Free MD Sample Files for Testing",
+
+    paragraphs: [
+      "These free MD sample files are useful when you need a real Markdown document to test an application, website or document-processing workflow. Download a sample MD file and use it to test uploads, Markdown renderers, parsers, previews, converters, documentation tools and other Markdown utilities.",
+
+      "The collection includes Markdown samples in several file sizes, from a lightweight 11 KB Markdown file to a larger 1 MB MD file. Different file sizes can help you test upload limits, Markdown rendering performance, parsing, conversion and how your application handles Markdown documents.",
+    ],
+
+    sizeHeading:
+      "Download MD Sample Files by Size",
+
+    sizeIntro:
+      "Choose an MD sample based on the type of testing you need to perform. Smaller Markdown files are useful for quick upload, parsing and rendering tests, while larger MD files can help with testing file-size limits, documentation processing, conversion performance and Markdown rendering.",
+
+    useCasesHeading:
+      "Common Uses for Sample MD Files",
+
+    useCasesIntro:
+      "Sample Markdown downloads can be useful for developers, QA testers, technical writers and anyone working with documentation or Markdown software. Use these files to test MD upload forms, Markdown parsers, renderers, previews, converters, README workflows and other Markdown utilities.",
+
+    useCases: [
+      "Testing MD upload forms and file size limits",
+      "Testing Markdown rendering and browser previews",
+      "Testing Markdown parsing and syntax processing",
+      "Testing MD-to-HTML and other document conversion",
+      "Testing README and documentation workflows",
+      "Testing Markdown file validation",
+      "Testing larger Markdown document uploads",
+    ],
+
+    howToHeading:
+      "How to Download a Sample MD File",
+
+    howToSteps: [
+      "Choose the MD sample file size you need.",
+      "Click the Download button next to the sample MD file.",
+      "Save the Markdown file to your device or testing environment.",
+      "Use the sample MD file to test your application, Markdown parser, renderer, converter or documentation workflow.",
+    ],
+  },
+
+  faqs: [
+    {
+      question:
+        "Where can I download free MD sample files?",
+
+      answer:
+        "You can download free MD sample files from FreePDFConvert. Choose an MD sample by file size above and click the Download button.",
+    },
+
+    {
+      question:
+        "What are sample MD files used for?",
+
+      answer:
+        "Sample MD files can be used to test Markdown uploads, parsers, renderers, previews, converters, README files, documentation systems and other Markdown-related software.",
+    },
+
+    {
+      question:
+        "Can I use these sample MD files for testing?",
+
+      answer:
+        "Yes. These sample MD files are provided as downloadable test files for development, testing, documentation tools, upload validation, Markdown parsing and document-processing workflows.",
+    },
+
+    {
+      question:
+        "What MD sample sizes are available?",
+
+      answer:
+        "The available MD samples currently include 11 KB, 101 KB and 1 MB Markdown files.",
+    },
+
+    {
+      question:
+        "What is an MD file?",
+
+      answer:
+        "An MD file is a Markdown document that uses plain text with Markdown syntax to create formatted content such as headings, paragraphs, lists, links, code blocks, tables and other documentation elements.",
+    },
+
+    {
+      question:
+        "What are Markdown files used for?",
+
+      answer:
+        "Markdown files are commonly used for README files, technical documentation, project notes, websites, blog content, developer documentation and other text-based content.",
+    },
+
+    {
+      question:
+        "Can I use MD sample files to test Markdown converters?",
+
+      answer:
+        "Yes. MD sample files can be used to test Markdown conversion workflows such as Markdown to HTML, Markdown to PDF and other supported document formats.",
+    },
+
+    {
+      question:
+        "Can MD sample files be used to test Markdown parsers?",
+
+      answer:
+        "Yes. Markdown sample files can be used to test Markdown parsing, syntax rendering, formatting support, code blocks, lists, links, tables and other Markdown features.",
+    },
+  ],
+
+  files: [
+    {
+      filename: "sample-md-11kb.md",
+
+      extension: "MD",
+
+      size: "11 KB",
+
+      description:
+        "11 KB Markdown sample file for quick upload testing, Markdown parsing, rendering, README checks and basic text processing.",
+
+      downloadUrl:
+        "/samples-files/md/sample-md-11kb.md",
+
+      slug: "md",
+    },
+
+    {
+      filename: "sample-md-101kb.md",
+
+      extension: "MD",
+
+      size: "101 KB",
+
+      description:
+        "101 KB Markdown sample file for testing MD uploads, Markdown rendering, parsing, documentation previews and conversion tools.",
+
+      downloadUrl:
+        "/samples-files/md/sample-md-101kb.md",
+
+      slug: "md",
+    },
+
+    {
+      filename: "sample-md-1mb.md",
+
+      extension: "MD",
+
+      size: "1 MB",
+
+      description:
+        "1 MB Markdown sample file for testing larger MD uploads, Markdown parsing, rendering performance, conversion and documentation processing.",
+
+      downloadUrl:
+        "/samples-files/md/sample-md-1mb.md",
+
+      slug: "md",
+    },
+  ],
+},
+
+{
+  slug: "tex",
+
+  label: "TEX",
+
+  shortLabel: "TEX sample files",
+
+  title: "Free TEX Sample Download – Sample LaTeX Files",
+
+  intro:
+    "Download free TEX sample files in different sizes for testing LaTeX documents, academic papers, technical documents, mathematical content, file uploads, parsers, converters and other TEX tools.",
+
+  description:
+    "Download free TEX sample files for testing, development and document processing. Choose from 11 KB, 101 KB and 1 MB LaTeX samples for uploads, previews, compilation, parsing, conversion and application testing.",
+
+  seo: {
+    primaryKeyword: "free TEX sample download",
+
+    secondaryKeywords: [
+      "sample TEX download",
+      "free sample TEX files",
+      "sample TEX file download",
+      "TEX sample files",
+      "TEX files for testing",
+      "TEX test file",
+      "LaTeX sample file",
+      "LaTeX files for testing",
+      "sample LaTeX document",
+      "download TEX sample files",
+      "LaTeX test file",
+      "LaTeX document download",
+    ],
+
+    useCases: [
+      "TEX upload testing",
+      "LaTeX document testing",
+      "LaTeX parser testing",
+      "LaTeX compilation testing",
+      "TEX conversion testing",
+      "academic document testing",
+      "mathematical document testing",
+      "technical document processing",
+      "file size limit testing",
+    ],
+  },
+
+  content: {
+    heading:
+      "Free TEX Sample Files for Testing",
+
+    paragraphs: [
+      "These free TEX sample files are useful when you need a real LaTeX source document to test an application, website or document-processing workflow. Download a sample TEX file and use it to test uploads, LaTeX parsers, document compilation, previews, converters and other TEX utilities.",
+
+      "The collection includes LaTeX samples in several file sizes, from a lightweight 11 KB TEX file to a larger 1 MB LaTeX document. Different file sizes can help you test upload limits, parsing performance, LaTeX compilation, document conversion and how your application handles TEX source files.",
+    ],
+
+    sizeHeading:
+      "Download TEX Sample Files by Size",
+
+    sizeIntro:
+      "Choose a TEX sample based on the type of testing you need to perform. Smaller LaTeX files are useful for quick upload, parsing and compilation tests, while larger TEX files can help with testing file-size limits, document processing, compilation performance and conversion workflows.",
+
+    useCasesHeading:
+      "Common Uses for Sample TEX Files",
+
+    useCasesIntro:
+      "Sample TEX downloads can be useful for developers, researchers, students, academics, technical writers and anyone working with LaTeX documents. Use these files to test TEX upload forms, LaTeX compilers, parsers, previews, converters and other document-processing tools.",
+
+    useCases: [
+      "Testing TEX upload forms and file size limits",
+      "Testing LaTeX document compilation",
+      "Testing TEX parsing and source processing",
+      "Testing TEX-to-PDF document conversion",
+      "Testing mathematical and academic documents",
+      "Testing LaTeX document validation",
+      "Testing larger LaTeX source file uploads",
+    ],
+
+    howToHeading:
+      "How to Download a Sample TEX File",
+
+    howToSteps: [
+      "Choose the TEX sample file size you need.",
+      "Click the Download button next to the sample TEX file.",
+      "Save the LaTeX source file to your device or testing environment.",
+      "Use the sample TEX file to test your application, LaTeX parser, compiler, converter or document-processing workflow.",
+    ],
+  },
+
+  faqs: [
+    {
+      question:
+        "Where can I download free TEX sample files?",
+
+      answer:
+        "You can download free TEX sample files from FreePDFConvert. Choose a TEX sample by file size above and click the Download button.",
+    },
+
+    {
+      question:
+        "What are sample TEX files used for?",
+
+      answer:
+        "Sample TEX files can be used to test LaTeX uploads, document compilation, parsers, previews, converters, mathematical documents, academic papers and other TEX-related software.",
+    },
+
+    {
+      question:
+        "Can I use these sample TEX files for testing?",
+
+      answer:
+        "Yes. These sample TEX files are provided as downloadable test files for development, testing, LaTeX compilation, document conversion, upload validation and TEX-processing workflows.",
+    },
+
+    {
+      question:
+        "What TEX sample sizes are available?",
+
+      answer:
+        "The available TEX samples currently include 11 KB, 101 KB and 1 MB LaTeX files.",
+    },
+
+    {
+      question:
+        "What is a TEX file?",
+
+      answer:
+        "A TEX file is a LaTeX source document that contains plain-text commands and content used to create formatted documents, academic papers, technical documents, mathematical equations and other publications.",
+    },
+
+    {
+      question:
+        "What are LaTeX files used for?",
+
+      answer:
+        "LaTeX files are commonly used for academic papers, research documents, scientific publications, mathematical content, technical documentation, books and professional typesetting.",
+    },
+
+    {
+      question:
+        "Can I use TEX sample files to test LaTeX converters?",
+
+      answer:
+        "Yes. TEX sample files can be used to test LaTeX compilation and conversion workflows such as TEX to PDF and other supported document formats.",
+    },
+
+    {
+      question:
+        "Can TEX sample files be used to test LaTeX parsers?",
+
+      answer:
+        "Yes. TEX sample files can be used to test LaTeX parsing, source-code processing, mathematical syntax, document structure and other LaTeX features.",
+    },
+  ],
+
+  files: [
+    {
+      filename: "sample-tex-11kb.tex",
+
+      extension: "TEX",
+
+      size: "11 KB",
+
+      description:
+        "11 KB TEX sample file for quick LaTeX upload testing, source parsing, document compilation and basic TEX processing.",
+
+      downloadUrl:
+        "/samples-files/tex/sample-tex-11kb.tex",
+
+      slug: "tex",
+    },
+
+    {
+      filename: "sample-tex-101kb.tex",
+
+      extension: "TEX",
+
+      size: "101 KB",
+
+      description:
+        "101 KB TEX sample file for testing LaTeX uploads, source parsing, compilation, document previews and conversion tools.",
+
+      downloadUrl:
+        "/samples-files/tex/sample-tex-101kb.tex",
+
+      slug: "tex",
+    },
+
+    {
+      filename: "sample-tex-1mb.tex",
+
+      extension: "TEX",
+
+      size: "1 MB",
+
+      description:
+        "1 MB TEX sample file for testing larger LaTeX source uploads, document compilation, parsing performance, conversion and processing workflows.",
+
+      downloadUrl:
+        "/samples-files/tex/sample-tex-1mb.tex",
+
+      slug: "tex",
+    },
+  ],
+},
+
+
+
+
+
 
 {
   slug: "webp",
@@ -4775,6 +6251,8 @@ export const SAMPLE_FORMATS = [
     },
   ],
 },
+
+
 ];
 
 export const SAMPLE_SLUGS = SAMPLE_FORMATS.map(

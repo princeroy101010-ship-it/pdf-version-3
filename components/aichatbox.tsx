@@ -1245,17 +1245,16 @@ export default function AIChatBox({
   return (
     <div
       className="
-         fixed
-      bottom-4
-      right-4
-      z-[9999]
-      flex
-      flex-col
-      items-end
-      pointer-events-none
-
-      sm:bottom-6
-      sm:right-6
+           fixed
+    bottom-4
+    right-4
+    z-[9999]
+    flex
+    flex-col
+    items-end
+    sm:bottom-6
+    sm:right-6
+  
       "
       style={
         {
@@ -1287,7 +1286,7 @@ export default function AIChatBox({
             h-full
             max-h-full
 
-            sm:h-full
+            
             sm:max-h-[680px]
             sm:w-[430px]
             sm:max-w-[430px]
