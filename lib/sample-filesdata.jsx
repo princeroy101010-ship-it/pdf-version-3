@@ -5980,6 +5980,244 @@ export const SAMPLE_FORMATS = [
   ],
 },
 
+{
+  slug: "azw3",
+
+  label: "AZW3",
+
+  shortLabel: "AZW3 sample files",
+
+  title: "Free AZW3 Sample Download – Sample Kindle eBook Files",
+
+  intro:
+    "Download free AZW3 sample files in different sizes for testing Kindle eBooks, eBook readers, file uploads, eBook viewers, converters and other AZW3 tools.",
+
+  description:
+    "Download free AZW3 sample files for testing, development and eBook processing. Choose from different Kindle eBook samples for uploads, previews, eBook readers, conversion, parsing and application testing.",
+
+  seo: {
+    primaryKeyword: "free AZW3 sample download",
+
+    secondaryKeywords: [
+      "sample AZW3 download",
+      "free sample AZW3 files",
+      "sample AZW3 file download",
+      "AZW3 sample files",
+      "AZW3 files for testing",
+      "AZW3 test file",
+      "Kindle sample file download",
+      "Kindle eBook files for testing",
+      "sample Kindle eBook",
+      "download AZW3 sample files",
+      "AZW3 eBook download",
+      "Kindle eBook sample",
+      "AZW3 ebook test file",
+    ],
+
+    useCases: [
+      "AZW3 upload testing",
+      "Kindle eBook testing",
+      "AZW3 reader testing",
+      "AZW3 viewer testing",
+      "AZW3 conversion testing",
+      "eBook processing",
+      "AZW3 parser testing",
+      "eBook rendering testing",
+      "file size limit testing",
+    ],
+  },
+
+  content: {
+    heading:
+      "Free AZW3 Sample Files for Testing",
+
+    paragraphs: [
+      "These free AZW3 sample files are useful when you need a real Kindle eBook file to test an application, website or eBook-processing workflow. Download a sample AZW3 file and use it to test uploads, eBook readers, previews, converters, parsers and other AZW3 utilities.",
+
+      "The collection includes AZW3 samples in different file sizes to help you test eBook uploads, rendering performance, conversion workflows and application compatibility. Different file sizes can help you test upload limits and how your software handles Kindle eBook files.",
+    ],
+
+    sizeHeading:
+      "Download AZW3 Sample Files by Size",
+
+    sizeIntro:
+      "Choose an AZW3 sample based on the type of testing you need to perform. Smaller Kindle eBook files are useful for quick upload and reader tests, while larger AZW3 files can help with testing file-size limits, eBook rendering, conversion performance and document processing.",
+
+    useCasesHeading:
+      "Common Uses for Sample AZW3 Files",
+
+    useCasesIntro:
+      "Sample AZW3 downloads can be useful for developers, QA testers, eBook publishers, authors and anyone working with Kindle eBook software. Use these files to test AZW3 upload forms, eBook readers, previews, converters, parsers and other eBook utilities.",
+
+    useCases: [
+      "Testing AZW3 upload forms and file size limits",
+      "Testing Kindle eBook readers and previews",
+      "Testing AZW3-to-other-format conversion",
+      "Testing eBook rendering and processing workflows",
+      "Testing AZW3 parsing and metadata extraction",
+      "Testing Kindle eBook file validation",
+      "Testing larger AZW3 eBook uploads",
+    ],
+
+    howToHeading:
+      "How to Download a Sample AZW3 File",
+
+    howToSteps: [
+      "Choose the AZW3 sample file size you need.",
+      "Click the Download button next to the sample AZW3 file.",
+      "Save the Kindle eBook file to your device or testing environment.",
+      "Use the sample AZW3 file to test your application, eBook reader, viewer, converter, parser or eBook-processing workflow.",
+    ],
+  },
+
+  faqs: [
+    {
+      question:
+        "Where can I download free AZW3 sample files?",
+
+      answer:
+        "You can download free AZW3 sample files from FreePDFConvert. Choose an AZW3 sample by file size above and click the Download button.",
+    },
+
+    {
+      question:
+        "What are sample AZW3 files used for?",
+
+      answer:
+        "Sample AZW3 files can be used to test Kindle eBook uploads, readers, viewers, previews, converters, parsers, metadata extraction, eBook processing and other AZW3-related software.",
+    },
+
+    {
+      question:
+        "Can I use these sample AZW3 files for testing?",
+
+      answer:
+        "Yes. These sample AZW3 files are provided as downloadable test files for development, testing, eBook utilities, upload validation, conversion and Kindle eBook-processing workflows.",
+    },
+
+    {
+      question:
+        "What is an AZW3 file?",
+
+      answer:
+        "An AZW3 file is an eBook format associated with Amazon Kindle devices and apps. It is commonly used to store Kindle eBook content and can support features such as formatted text, images and other eBook elements.",
+    },
+
+    {
+      question:
+        "What are AZW3 files used for?",
+
+      answer:
+        "AZW3 files are primarily used for Kindle eBooks and digital publications. They can contain formatted text, images, metadata and other content required for displaying an eBook.",
+    },
+
+    {
+      question:
+        "Can I use AZW3 sample files to test eBook converters?",
+
+      answer:
+        "Yes. AZW3 sample files can be used to test eBook conversion workflows such as AZW3 to EPUB, AZW3 to PDF and other supported eBook formats.",
+    },
+
+    {
+      question:
+        "Can AZW3 sample files be used to test eBook readers?",
+
+      answer:
+        "Yes. AZW3 sample files can be used to test eBook readers, previews, rendering, navigation, formatting and other Kindle eBook reading features.",
+    },
+
+    {
+      question:
+        "Can I use AZW3 files for eBook testing?",
+
+      answer:
+        "Yes. AZW3 test files are useful for checking eBook uploads, rendering, conversion, metadata handling, parsing and compatibility across eBook applications.",
+    },
+  ],
+
+  files: [
+    {
+      filename: "Around the World in 28 Languages.azw3",
+
+      extension: "AZW3",
+
+      size: "3.3 MB",
+
+      description:
+        "3.3 MB AZW3 sample file for quick Kindle eBook upload testing, reader previews, eBook rendering and basic AZW3 processing.",
+
+      downloadUrl:
+        "/samples-files/azw3/Around-the-World-in-28-Languages.azw3",
+
+      slug: "azw3",
+    },
+
+    {
+      filename: "Alices Adventures in Wonderland.azw3",
+
+      extension: "AZW3",
+
+      size: "860 KB",
+
+      description:
+        "860 KB AZW3 sample file for testing Kindle eBook uploads, readers, previews, converters, parsers and eBook processing tools.",
+
+      downloadUrl:
+        "/samples-files/azw3/Alices-Adventures-in-Wonderland.azw3",
+
+      slug: "azw3",
+    },
+
+    {
+      filename: "famouspaintings.azw3",
+
+      extension: "AZW3",
+
+      size: "10 MB",
+
+      description:
+        "10 MB AZW3 sample file for testing Kindle eBook processing, conversion, uploads, rendering and browser-based eBook tools.",
+
+      downloadUrl:
+        "/samples-files/azw3/famouspaintings.azw3",
+
+      slug: "azw3",
+    },
+
+    {
+      filename: "sample1.azw3",
+
+      extension: "AZW3",
+
+      size: "216 KB",
+
+      description:
+        "216 KB AZW3 sample file for testing larger Kindle eBook uploads, eBook readers, conversion tools and processing performance.",
+
+      downloadUrl:
+        "/samples-files/azw3/sample1.azw3",
+
+      slug: "azw3",
+    },
+
+    {
+      filename: "Sway.azw3",
+
+      extension: "AZW3",
+
+      size: "227 KB",
+
+      description:
+        "227 KB AZW3 sample file for testing large Kindle eBook uploads, file size limits, AZW3 conversion and eBook processing performance.",
+
+      downloadUrl:
+        "/samples-files/azw3/Sway.azw3",
+
+      slug: "azw3",
+    },
+  ],
+},
 
 
 
