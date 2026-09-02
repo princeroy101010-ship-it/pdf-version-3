@@ -125,7 +125,7 @@ export default function GoogleDriveCallbackPage() {
     setStatus('Opening Google Drive...');
 
     const backend =
-      process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+      process.env.NEXT_PUBLIC_API_URL || 'https://www.resourcepool-pool.shop';
 
     // Fetch a real GOOGLE access token (not your app JWT) for Picker
     const tokenRes = await fetch(`${backend}/api/v1/cloud/google/token/`, {

@@ -28,7 +28,7 @@ export const metadata = {
     "free PDF converter",
   ],
   alternates: {
-    canonical: "/about",
+    canonical: "/about-us",
   },
   robots: {
     index: true,
@@ -45,7 +45,7 @@ export const metadata = {
     title: "About Us — FreePDFConvert",
     description:
       "Learn about FreePDFConvert, our free online PDF tools, document conversion services, and goal of making PDF tasks easier.",
-    url: `${SITE_URL}/about`,
+    url: `${SITE_URL}/about-us`,
     siteName: "FreePDFConvert",
     type: "website",
     locale: "en_US",
@@ -72,8 +72,8 @@ const structuredData = {
   "@graph": [
     {
       "@type": "AboutPage",
-      "@id": `${SITE_URL}/about#webpage`,
-      url: `${SITE_URL}/about`,
+      "@id": `${SITE_URL}/about-us#webpage`,
+      url: `${SITE_URL}/about-us`,
       name: "About Us — FreePDFConvert",
       description:
         "Learn about FreePDFConvert, our free online PDF tools, document conversion services, privacy approach, and goal of making PDF tasks easier.",

@@ -140,7 +140,7 @@ export default function RootLayout({ children }) {
           src="https://www.googletagmanager.com/gtag/js?id=G-X7HW9F8FV6"
           strategy="afterInteractive"
         />
-<Script src="https://quge5.com/88/tag.min.js" data-zone="273609" async data-cfasync="false"></Script>
+
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
