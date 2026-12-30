@@ -238,6 +238,8 @@ const ExtractImageIcon = (
 );
 
 export function IconWordToPdf() { return <DocIconBase color="#2B579A" label="W" fontSize={14} />; }
+export function IconDocToPdf() { return <DocIconBase color="#2B579A" label="D" fontSize={14} />; }
+export function IconDocxToPdf() { return <DocIconBase color="#2B579A" label="X" fontSize={14} />; }
 export function IconExcelToPdf() { return <DocIconBase color="#217346" label="X" fontSize={14} />; }
 export function IconPptToPdf() { return <DocIconBase color="#D24726" label="P" fontSize={14} />; }
 export function IconJpgToPdf() { return <DocIconBase color="#7B3FA0" kind="image" />; }
