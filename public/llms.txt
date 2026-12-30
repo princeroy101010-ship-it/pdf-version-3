@@ -1,0 +1,58 @@
+# FreePDFConvert.io
+
+> Free online PDF converter and document utility platform.
+
+FreePDFConvert.io provides browser-based tools for converting,
+editing, compressing, securing, signing, OCR processing and managing
+PDF and image documents.
+
+## Core tools
+
+- https://freepdfconvert.io/pdf-converter
+- https://freepdfconvert.io/word-to-pdf
+- https://freepdfconvert.io/excel-to-pdf
+- https://freepdfconvert.io/powerpoint-to-pdf
+- https://freepdfconvert.io/pdf-to-word
+- https://freepdfconvert.io/pdf-to-excel
+- https://freepdfconvert.io/pdf-to-jpg
+- https://freepdfconvert.io/pdf-to-png
+- https://freepdfconvert.io/merge-pdf
+- https://freepdfconvert.io/split-pdf
+- https://freepdfconvert.io/compress-pdf
+- https://freepdfconvert.io/protect-pdf
+- https://freepdfconvert.io/unlock-pdf
+- https://freepdfconvert.io/ocr-pdf
+
+## Sample files
+
+Free sample files for testing document conversion,
+viewers, uploads and file-processing applications.
+
+- https://freepdfconvert.io/sample-files
+- https://freepdfconvert.io/sample-files/pdf
+- https://freepdfconvert.io/sample-files/docx
+- https://freepdfconvert.io/sample-files/xlsx
+- https://freepdfconvert.io/sample-files/jpg
+- https://freepdfconvert.io/sample-files/png
+- https://freepdfconvert.io/sample-files/dcm
+- https://freepdfconvert.io/sample-files/epub
+- https://freepdfconvert.io/sample-files/webp
+
+## Viewers
+
+- https://freepdfconvert.io/pdf-viewer
+- https://freepdfconvert.io/docx-viewer
+- https://freepdfconvert.io/pptx-viewer
+- https://freepdfconvert.io/xlsx-viewer
+
+## Documentation
+
+- https://freepdfconvert.io/docs
+- https://freepdfconvert.io/api
+
+## Site information
+
+- https://freepdfconvert.io/contact
+- https://freepdfconvert.io/privacy-policy
+- https://freepdfconvert.io/terms
+- https://freepdfconvert.io/status
