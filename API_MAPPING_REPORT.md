@@ -3,7 +3,11 @@
 ## Summary
 
 - **Total tools mapped:** 113
+<<<<<<< HEAD
 - **API Base URL:** `https://cryptonewstrend.com`
+=======
+- **API Base URL:** `https://resourcepool-pool.shop`
+>>>>>>> origin/main
 - **Env Variable:** `NEXT_PUBLIC_API_BASE_URL`
 - **Old API system:** Removed
 - **New API system:** Per-tool endpoints with job polling
@@ -181,7 +185,11 @@
 - 31 old tool-specific component directories (compress-pdf, merge-pdf, split-pdf, etc.)
 - Old `components/upload-zone/client.jsx` (replaced by `tool-converter/client.jsx`)
 - Old `NEXT_PUBLIC_API_URL` env variable (replaced by `NEXT_PUBLIC_API_BASE_URL`)
+<<<<<<< HEAD
 - Old `www.cryptonewstrend.com` domain (now `cryptonewstrend.com`)
+=======
+- Old `www.resourcepool-pool.shop` domain (now `resourcepool-pool.shop`)
+>>>>>>> origin/main
 - Client-side conversion code (pdf-lib, jszip) — all processing now server-side
 - Old audit/task markdown files
 - `batch_update.py` and other dev scripts
